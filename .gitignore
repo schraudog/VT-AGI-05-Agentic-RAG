@@ -1,0 +1,25 @@
+# API credentials
+.env
+.env.*
+!.env.example
+
+# VSCode
+.vscode/
+
+# Archived project files
+archive/
+
+# Additional vector db storage
+.chroma_db/
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local vector databases
+.chroma/
+.qdrant/
